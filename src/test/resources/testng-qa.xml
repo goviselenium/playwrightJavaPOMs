@@ -1,0 +1,40 @@
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="QA Test Suite" verbose="1" parallel="methods" thread-count="2">
+
+    <parameter name="environment" value="qa"/>
+
+    <listeners>
+        <listener class-name="com.framework.listeners.TestNGListener"/>
+    </listeners>
+
+    <!-- ──────────────────────────────────────────────
+         SMOKE — Quick sanity on QA
+    ────────────────────────────────────────────── -->
+    <test name="QA - Smoke Tests" preserve-order="true">
+        <groups>
+            <run>
+                <include name="smoke"/>
+            </run>
+        </groups>
+        <classes>
+            <class name="com.framework.tests.LoginTest"/>
+            <class name="com.framework.tests.VisibilityTest"/>
+        </classes>
+    </test>
+
+    <!-- ──────────────────────────────────────────────
+         REGRESSION — Full suite on QA
+    ────────────────────────────────────────────── -->
+    <test name="QA - Regression Tests" preserve-order="true">
+        <groups>
+            <run>
+                <include name="regression"/>
+            </run>
+        </groups>
+        <classes>
+            <class name="com.framework.tests.LoginTest"/>
+            <class name="com.framework.tests.VisibilityTest"/>
+        </classes>
+    </test>
+
+</suite>

@@ -1,0 +1,41 @@
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="Staging Test Suite" verbose="1" parallel="methods" thread-count="2">
+
+    <parameter name="environment" value="staging"/>
+
+    <listeners>
+        <listener class-name="com.framework.listeners.TestNGListener"/>
+    </listeners>
+
+    <!-- ──────────────────────────────────────────────
+         SMOKE — Sanity check on Staging
+    ────────────────────────────────────────────── -->
+    <test name="Staging - Smoke Tests" preserve-order="true">
+        <groups>
+            <run>
+                <include name="smoke"/>
+            </run>
+        </groups>
+        <classes>
+            <class name="com.framework.tests.LoginTest"/>
+            <class name="com.framework.tests.VisibilityTest"/>
+        </classes>
+    </test>
+
+    <!-- ──────────────────────────────────────────────
+         REGRESSION — Full regression on Staging
+    ────────────────────────────────────────────── -->
+    <test name="Staging - Regression Tests" preserve-order="true">
+        <groups>
+            <run>
+                <include name="regression"/>
+                <include name="visibility"/>
+            </run>
+        </groups>
+        <classes>
+            <class name="com.framework.tests.LoginTest"/>
+            <class name="com.framework.tests.VisibilityTest"/>
+        </classes>
+    </test>
+
+</suite>
