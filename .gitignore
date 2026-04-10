@@ -1,0 +1,75 @@
+# Build results
+[Dd]ebug/
+[Dd]ebugPublic/
+[Rr]elease/
+[Rr]eleases/
+[Xx]64/
+[Xx]86/
+x64/
+x86/
+bld/
+[Bb]in/
+[Oo]bj/
+[Ll]og/
+[Ll]ogs/
+
+# Visual Studio cache/options
+.vs/
+.vscode/
+*.sln.iml
+
+# Test results
+TestResults/
+test-results/
+[Tt]est[Rr]esult*/
+[Bb]uild[Ll]og.*
+
+# User-specific files
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# NuGet
+*.nupkg
+*.snupkg
+.nuget/
+NuGetPackage/
+
+# Playwright
+.playwright/
+
+# Test artifacts
+screenshots/
+videos/
+logs/
+test-output/
+
+# OS files
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+
+# IDE
+.idea/
+*.iml
+*.code-workspace
+
+# Environment
+.env
+.env.local
+
+# Package managers
+node_modules/
+dist/
+build/
+
+# Temporary files
+*.tmp
+*.temp
+~*
+
+# Output files
+output.txt
+*.log
